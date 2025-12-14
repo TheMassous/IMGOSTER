@@ -1,0 +1,53 @@
+name: calm_crew_kids
+description: A gamified mental health app for children with AI-driven emotional support.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Navigation
+  go_router: ^13.0.0
+  
+  # Animations
+  flutter_animate: ^4.3.0
+  
+  # WebView
+  webview_flutter: ^4.4.2
+  
+  # UI
+  google_fonts: ^6.1.0
+  
+  # Utilities
+  uuid: ^4.2.2
+  
+  # Text to Speech
+  flutter_tts: ^4.0.2
+  
+  # Speech to Text
+  speech_to_text: ^6.6.2
+  
+  # HTTP Client
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.7
+  riverpod_lint: ^2.3.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/idols/
